@@ -42,6 +42,20 @@ function App() {
 
   const experience = [
     {
+      company: "GolfNorth Properties",
+      role: "Accounts Payable Analyst",
+      location: "Ontario, Canada",
+      dates: "Aug. 2026 - Present",
+      highlights: [
+        "Process and verify invoices across multiple entities using NetSuite, ensuring accurate accounts payable records and compliance with payment terms and due dates.",
+        "Manage accounts payable transactions, process vendor payments, and maintain timely payment schedules to support efficient financial operations.",
+        "Reconcile vendor statements, investigate payment discrepancies, and resolve invoice-related issues through effective communication with vendors and internal stakeholders.",
+        "Support month-end and year-end close activities by validating payment documentation, maintaining financial records, and ensuring AP transaction accuracy.",
+        "Maintain organized accounts payable documentation and monitor invoice workflows to improve record accuracy, audit readiness, and reporting reliability.",
+        "Utilize NetSuite, Microsoft Excel, and Microsoft Office to streamline invoice processing, vendor account management, and accounts payable reporting while supporting continuous process improvements."
+      ]
+    },
+    {
       company: "Reliasat",
       role: "Data Analytics",
       location: "Montreal, QC",
@@ -51,15 +65,14 @@ function App() {
         "Maintained structured datasets, investigated transaction inconsistencies, and contributed to weekly planning, resource allocation, and business performance reporting.",
         "Automated Excel-based reconciliation workflows using advanced formulas and reporting tools, reducing manual review effort by 25% and improving recurring validation efficiency.",
         "Prepared 10+ cross-functional reports summarizing transaction trends, quality gaps, and business insights for finance, operations, and stakeholder teams.",
-        "Reviewed ERP transaction patterns and reporting gaps across 500+ transactions and 4+ operational data categories, identifying discrepancies and process improvement opportunities to strengthen month-end reporting inputs.",
-        "Managed inventory, procurement, and operational reporting activities by organizing transaction records, updating tracking files, and improving visibility into recurring workflow issues."
+        "Supported inventory, procurement, and month-end reporting by maintaining ERP records, monitoring operational data quality, and improving visibility into recurring workflow bottlenecks across cross-functional teams."
       ]
     },
     {
       company: "Wilfrid Laurier University",
       role: "Research Assistant - Accounting",
       location: "Waterloo, ON | Remote",
-      dates: "May 2023 - Aug. 2023",
+      dates: "May 2024 - Aug. 2024",
       highlights: [
         "Researched stock market reactions across 3 key taxation themes — tax policy changes, corporate tax avoidance, and tax aggressiveness — by collecting, organizing, and analyzing financial, accounting, and market data.",
         "Analyzed research findings across 4 areas: corporate taxation, business ownership structures, managerial decision-making, and firm responses to tax policy changes, identifying trends and supporting research conclusions.",
@@ -71,7 +84,7 @@ function App() {
       company: "Wilf's Restaurant & Bar",
       role: "Operations Coordinator",
       location: "Waterloo, ON",
-      dates: "Sept. 2023 - Present",
+      dates: "Sep. 2022 - Apr. 2026",
       highlights: [
         "Coordinated daily transaction tracking, order workflows, and cash-flow processes across 100+ customer transactions, maintaining accurate records and supporting efficient business operations.",
         "Built Excel-based tracking tools and dashboards to monitor operating metrics, transaction trends, and performance indicators, improving management visibility into daily performance.",
@@ -338,7 +351,7 @@ function App() {
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-display text-black mb-8 tracking-wide leading-tight break-words">WORK EXPERIENCE</h2>
             <div className="w-16 h-0.5 bg-brown mx-auto mb-8"></div>
             <p className="text-lg text-brown max-w-3xl mx-auto font-light">
-              Financial operations, data analytics, and business operations experience across data analytics, academic research, and hospitality operations.
+              Financial operations, accounts payable, and business operations experience across accounts payable, data analytics, academic research, and hospitality operations.
             </p>
           </div>
           <div className="space-y-10">
